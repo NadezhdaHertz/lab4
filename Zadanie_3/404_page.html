@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Страница не найдена — 404</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            /* Фоновая графика */
+            background-image: url("img/404_bg.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.55);
+            z-index: 0;
+        }
+
+        .error-wrapper {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            width: 90%;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 20px;
+            padding: 30px 35px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(6px);
+        }
+
+        .error-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .error-code {
+            font-size: 64px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .error-title {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        .university-name {
+            margin-bottom: 15px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .error-text {
+            margin-bottom: 20px;
+            line-height: 1.5;
+            font-size: 15px;
+            opacity: 0.95;
+        }
+
+        .error-text strong {
+            font-weight: 600;
+        }
+
+        .links-title {
+            font-size: 16px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .link-card {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 10px 12px;
+            transition: transform 0.15s ease, background 0.15s ease;
+        }
+
+        .link-card a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .link-card small {
+            display: block;
+            font-size: 12px;
+            opacity: 0.8;
+            margin-top: 3px;
+        }
+
+        .link-card:hover {
+            transform: translateY(-2px);
+            background: rgba(255, 255, 255, 0.16);
+        }
+
+        .contacts {
+            font-size: 13px;
+            opacity: 0.85;
+            line-height: 1.6;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 10px;
+        }
+
+        .contacts a {
+            color: #ffe19d;
+            text-decoration: none;
+        }
+
+        .contacts a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .error-code {
+                font-size: 48px;
+            }
+            .error-wrapper {
+                padding: 22px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="overlay"></div>
+
+<div class="error-wrapper">
+    <div class="error-header">
+        <div class="error-code">404</div>
+        <div class="error-title">Страница не найдена</div>
+    </div>
+
+    <div class="university-name">
+        Официальный сайт учебного заведения «Поволжский государственный университет»
+    </div>
+
+    <div class="error-text">
+        К сожалению, страница, которую вы пытаетесь открыть, не существует, была удалена
+        или временно недоступна.<br>
+        Проверьте правильность адреса в строке браузера или воспользуйтесь разделами ниже.
+    </div>
+
+    <div class="links-title">Полезные разделы сайта:</div>
+    <div class="links-grid">
+        <div class="link-card">
+            <a href="index.html">Главная страница</a>
+            <small>Общая информация, новости и объявления.</small>
+        </div>
+        <div class="link-card">
+            <a href="#">Расписание занятий</a>
+            <small>Актуальное расписание для студентов и преподавателей.</small>
+        </div>
+        <div class="link-card">
+            <a href="#">Электронный журнал / ЛК студента</a>
+            <small>Успеваемость, задания, учебные материалы.</small>
+        </div>
+        <div class="link-card">
+            <a href="#">Приёмная комиссия</a>
+            <small>Информация для абитуриентов и контакты приёмной комиссии.</small>
+        </div>
+        <div class="link-card">
+            <a href="#">Контакты</a>
+            <small>Телефоны, e-mail, схема проезда.</small>
+        </div>
+    </div>
+
+    <div class="contacts">
+        Если вы уверены, что страница должна существовать, сообщите об ошибке в службу технической поддержки:<br>
+        e-mail: <a href="mailto:it-support@example.com">help@volgatech.ru</a><br>
+        телефон: 8(8362)68-68-09.<br>
+        <br>
+        © ИСТ-37, 2025
+    </div>
+</div>
+</body>
+</html>

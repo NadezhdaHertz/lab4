@@ -1,0 +1,186 @@
+*,
+*:before,
+*:after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Фон теперь картинка + лёгкий градиент */
+body{
+    height: 100vh;
+    font-family: 'Poppins',sans-serif;
+    background:
+        linear-gradient(135deg, rgba(15,23,42,0.65), rgba(56,189,248,0.55)),
+        url("../img/todo_bg.jpg") center/cover no-repeat fixed;
+}
+
+/* Контейнер слегка «стеклянный» */
+.container{
+    width: 40%;
+    top: 50%;
+    left: 50%;
+    background: rgba(248, 250, 252, 0.95);
+    border-radius: 16px;
+    min-width: 450px;
+    position: absolute;
+    min-height: 120px;
+    transform: translate(-50%,-50%);
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.4);
+}
+
+/* Верхний блок с вводом */
+#newtask{
+    position: relative;
+    padding: 24px 22px 18px;
+}
+
+/* Поле ввода стало чуть шире */
+#newtask input{
+    width: 80%;
+    height: 45px;
+    padding: 12px;
+    color: #0f172a;
+    font-weight: 500;
+    position: relative;
+    border-radius: 8px;
+    font-family: 'Poppins',sans-serif;
+    font-size: 15px;
+    border: 2px solid #e2e8f0;
+    background-color: #ffffff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+#newtask input::placeholder{
+    color: #94a3b8;
+}
+
+#newtask input:focus{
+    outline: none;
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 3px rgba(14,165,233,0.25);
+    background-color: #f8fafc;
+}
+
+/* Кнопка стала меньше и с иконкой */
+#newtask button{
+    position: relative;
+    float: right;
+    font-weight: 500;
+    font-size: 16px;
+    background: #10b981;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    outline: none;
+    width: 15%;          /* было 20% — уменьшили */
+    height: 45px;
+    border-radius: 8px;
+    font-family: 'Poppins',sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+#newtask button:hover{
+    background: #059669;
+    box-shadow: 0 8px 18px rgba(16,185,129,0.45);
+}
+
+#newtask button:active{
+    transform: translateY(1px);
+    box-shadow: 0 4px 10px rgba(16,185,129,0.4);
+}
+
+/* SVG-иконка "плюс" на кнопке */
+.icon-add{
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Блок со списком задач */
+#tasks{
+    border-radius: 0 0 16px 16px;
+    width: 100%;
+    position: relative;
+    background-color: #f8fafc;
+    padding: 16px 22px 22px;
+    margin-top: 4px;
+}
+
+/* Оформление одной задачи */
+.task{
+    border-radius: 10px;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #e2e8f0;
+    cursor: pointer;
+    background-color: #e2f3ff;
+    height: 52px;
+    margin-bottom: 10px;
+    padding: 8px 12px;
+    display: flex;
+    transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.task:hover{
+    background-color: #dbeafe;
+    box-shadow: 0 4px 12px rgba(148,163,184,0.35);
+    transform: translateY(-1px);
+}
+
+/* Текст задачи */
+.task span{
+    font-family: 'Poppins',sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #0f172a;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding-right: 10px;
+}
+
+/* Кнопка удаления теперь только с SVG-иконкой, без прямоугольника */
+.task button{
+    background-color: transparent;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    height: 32px;
+    width: 32px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+/* Иконка корзины */
+.icon-trash{
+    width: 18px;
+    height: 18px;
+    fill: #ef4444;
+    transition: fill 0.2s ease;
+}
+
+/* Ховер по кнопке удаления */
+.task button:hover{
+    background-color: rgba(248,113,113,0.12);
+}
+
+.task button:hover .icon-trash{
+    fill: #dc2626;
+}
+
+.task button:active{
+    transform: translateY(1px);
+}
